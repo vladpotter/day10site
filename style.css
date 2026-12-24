@@ -1,0 +1,265 @@
+body {
+    background-color: lightgreen;
+}
+
+
+.image {
+    position: relative;
+}
+
+.day1 {
+    scale:0.1;
+    position: absolute;
+    top: -800px;
+    left:-700px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day1:hover ~ .day1b {
+   transform: translateX(-2000px);
+}
+
+.day1b {
+    scale:0.1;
+    position:absolute;
+    top:-800px;
+    left:-700px;
+    z-index:-1;
+    transition: all 0.3s ease-in-out;
+}
+
+.day2 {
+    scale:0.1;
+    position: absolute;
+    top: -800px;
+    left:-300px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day2:hover ~ .day2b{
+   transform: translateX(-2000px);
+}
+
+
+.day2b {
+    scale:0.1;
+    position:absolute;
+    top:-800px;
+    left:-300px;
+    z-index:-1;
+    transition: all 0.3s ease-in-out;
+}
+
+.day3 {
+    scale:0.1;
+    position: absolute;
+    top: -800px;
+    left: 200px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day3:hover ~.day3b{
+   transform: translateX(-2000px);
+}
+
+
+.day3b {
+    scale:0.1;
+    position:absolute;
+    top:-800px;
+    left: 200px;
+    z-index:-1;
+    transition: all 0.3s ease-in-out;
+}
+
+.day4 {
+    scale:0.1;
+    position: absolute;
+    top: -400px;
+    left: -700px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day4:hover ~ .day4b{
+   transform: translateX(-2000px);
+}
+
+
+.day4b {
+    scale:0.1;
+    position:absolute;
+    top:-400px;
+    left: -700px;
+    z-index:-1;
+    transition: all 0.3s ease-in-out;
+}
+
+.day5 {
+    scale:0.1;
+    position: absolute;
+    top: -400px;
+    left: -300px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day5:hover ~ .day5b {
+   transform: translateX(-2000px);
+}
+
+.day5b {
+    scale:0.1;
+    position:absolute;
+    top:-400px;
+    left: -300px;
+    z-index:-1;
+    transition: all 0.3s ease-in-out;
+}
+
+.day6b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top:-400px;
+    left: 200px;
+    z-index:-1;
+}
+
+.day6 {
+    scale:0.1;
+    position: absolute;
+    top: -400px;
+    left: 200px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day6:hover ~ .day6b {
+   transform: translateX(-2000px);
+}
+
+
+.day6b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top:-400px;
+    left: 200px;
+    z-index:-1;
+}
+
+
+.day7 {
+    scale:0.1;
+    position: absolute;
+    top: 0px;
+    left: -700px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day7:hover ~ .day7b {
+   transform: translateX(-2000px);
+}
+
+
+.day7b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top: 0px;
+    left: -700px;
+    z-index:-1;
+}
+
+.day8 {
+    scale:0.1;
+    position: absolute;
+    top: 0px;
+    left: -300px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day8:hover ~ .day8b {
+   transform: translateX(-2000px);
+}
+
+
+.day8b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top: 0px;
+    left: -300px;
+    z-index:-1;
+}
+
+.day9 {
+    scale:0.1;
+    position: absolute;
+    top: 0px;
+    left: 200px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day9:hover ~ .day9b {
+   transform: translateX(-2000px);
+}
+
+
+.day9b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top: 0px;
+    left: 200px;
+    z-index:-1;
+}
+
+.day10 {
+    scale:0.1;
+    position: absolute;
+    top: 400px;
+    left: -300px;
+    transition: all 0.3s ease-in-out;
+    
+    
+}
+
+.day10:hover ~ .day10b {
+   transform: translateX(-2000px);
+}
+
+
+.day10b {
+    transition: all 0.3s ease-in-out;
+    scale:0.1;
+    position:absolute;
+    top: 400px;
+    left: -300px;
+    z-index:-1;
+}
+
+header {
+    color:red;
+    font-size: 50px;
+}
+
+* {
+    text-align: center;
+}
