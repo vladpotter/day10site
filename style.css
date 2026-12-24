@@ -33,7 +33,7 @@ body {
 .day2 {
     scale:0.1;
     position: absolute;
-    top: -800px;
+    top: -700px;
     left:-300px;
     transition: all 0.3s ease-in-out;
     
@@ -48,7 +48,7 @@ body {
 .day2b {
     scale:0.1;
     position:absolute;
-    top:-800px;
+    top:-700px;
     left:-300px;
     z-index:-1;
     transition: all 0.3s ease-in-out;
@@ -263,3 +263,17 @@ header {
 * {
     text-align: center;
 }
+
+
+.gift {
+    position: absolute;
+    width: 50px;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    z-index: 10;
+}
+
+body.placing {
+    cursor: crosshair;
+}
+
